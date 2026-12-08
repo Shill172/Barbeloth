@@ -19,7 +19,7 @@ FIRST_APPEARANCE_FILE = ROOT / "resources" / "first_appearance.csv"
 AVATARS_FILE = ROOT / "resources" / "avatars.json"
 LOC_FILE = ROOT / "resources" / "loc.json"
 
-CURRENT_PATCH = 7.0
+CURRENT_PATCH = 7.2
 
 # Standard characters, Archons, Luna version map are manually maintained as no API expose them
 STANDARD_CHARACTERS = [

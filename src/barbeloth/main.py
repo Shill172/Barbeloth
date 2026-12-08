@@ -10,7 +10,7 @@ from barbeloth.model import predict_next_patch, prepare_features
 
 GOOGLE_DOC_ID = "1QLE2W3Suz-UgJCLKWL7FuffZlP5a7QUy"
 GOOGLE_GID = "551073839"
-NEXT_PATCH = 7.1
+NEXT_PATCH = 7.3
 
 def main(): 
     print("Fetching Google Sheet...")

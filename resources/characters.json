@@ -1,59 +1,35 @@
 {
-    "Albedo": {
-        "element": "Geo",
-        "weapon": "Sword"
-    },
-    "Alhaitham": {
-        "element": "Dendro",
-        "weapon": "Sword"
-    },
-    "Arataki Itto": {
-        "element": "Geo",
-        "weapon": "Claymore"
-    },
-    "Arlecchino": {
-        "element": "Pyro",
-        "weapon": "Polearm"
-    },
     "Kamisato Ayaka": {
         "element": "Cryo",
         "weapon": "Sword"
     },
-    "Kamisato Ayato": {
-        "element": "Hydro",
-        "weapon": "Sword"
+    "Venti": {
+        "element": "Anemo",
+        "weapon": "Bow"
     },
-    "Baizhu": {
-        "element": "Dendro",
+    "Xiao": {
+        "element": "Anemo",
+        "weapon": "Polearm"
+    },
+    "Klee": {
+        "element": "Pyro",
         "weapon": "Catalyst"
     },
-    "Chiori": {
+    "Zhongli": {
         "element": "Geo",
-        "weapon": "Sword"
-    },
-    "Clorinde": {
-        "element": "Electro",
-        "weapon": "Sword"
-    },
-    "Cyno": {
-        "element": "Electro",
         "weapon": "Polearm"
     },
-    "Emilie": {
-        "element": "Dendro",
-        "weapon": "Polearm"
-    },
-    "Eula": {
-        "element": "Cryo",
-        "weapon": "Claymore"
-    },
-    "Furina": {
+    "Tartaglia": {
         "element": "Hydro",
-        "weapon": "Sword"
+        "weapon": "Bow"
     },
     "Ganyu": {
         "element": "Cryo",
         "weapon": "Bow"
+    },
+    "Albedo": {
+        "element": "Geo",
+        "weapon": "Sword"
     },
     "Hu Tao": {
         "element": "Pyro",
@@ -63,77 +39,25 @@
         "element": "Anemo",
         "weapon": "Sword"
     },
-    "Kinich": {
-        "element": "Dendro",
-        "weapon": "Claymore"
-    },
-    "Klee": {
-        "element": "Pyro",
-        "weapon": "Catalyst"
-    },
-    "Sangonomiya Kokomi": {
-        "element": "Hydro",
-        "weapon": "Catalyst"
-    },
-    "Lyney": {
+    "Yoimiya": {
         "element": "Pyro",
         "weapon": "Bow"
     },
-    "Mualani": {
-        "element": "Hydro",
-        "weapon": "Catalyst"
-    },
-    "Nahida": {
-        "element": "Dendro",
-        "weapon": "Catalyst"
-    },
-    "Navia": {
-        "element": "Geo",
+    "Eula": {
+        "element": "Cryo",
         "weapon": "Claymore"
-    },
-    "Neuvillette": {
-        "element": "Hydro",
-        "weapon": "Catalyst"
-    },
-    "Nilou": {
-        "element": "Hydro",
-        "weapon": "Sword"
     },
     "Raiden Shogun": {
         "element": "Electro",
         "weapon": "Polearm"
     },
-    "Shenhe": {
-        "element": "Cryo",
-        "weapon": "Polearm"
-    },
-    "Sigewinne": {
+    "Sangonomiya Kokomi": {
         "element": "Hydro",
-        "weapon": "Bow"
-    },
-    "Tartaglia": {
-        "element": "Hydro",
-        "weapon": "Bow"
-    },
-    "Venti": {
-        "element": "Anemo",
-        "weapon": "Bow"
-    },
-    "Wanderer": {
-        "element": "Anemo",
         "weapon": "Catalyst"
     },
-    "Wriothesley": {
-        "element": "Cryo",
-        "weapon": "Catalyst"
-    },
-    "Xianyun": {
-        "element": "Anemo",
-        "weapon": "Catalyst"
-    },
-    "Xiao": {
-        "element": "Anemo",
-        "weapon": "Polearm"
+    "Arataki Itto": {
+        "element": "Geo",
+        "weapon": "Claymore"
     },
     "Yae Miko": {
         "element": "Electro",
@@ -143,13 +67,89 @@
         "element": "Hydro",
         "weapon": "Bow"
     },
-    "Yoimiya": {
+    "Shenhe": {
+        "element": "Cryo",
+        "weapon": "Polearm"
+    },
+    "Kamisato Ayato": {
+        "element": "Hydro",
+        "weapon": "Sword"
+    },
+    "Nilou": {
+        "element": "Hydro",
+        "weapon": "Sword"
+    },
+    "Cyno": {
+        "element": "Electro",
+        "weapon": "Polearm"
+    },
+    "Nahida": {
+        "element": "Dendro",
+        "weapon": "Catalyst"
+    },
+    "Wanderer": {
+        "element": "Anemo",
+        "weapon": "Catalyst"
+    },
+    "Alhaitham": {
+        "element": "Dendro",
+        "weapon": "Sword"
+    },
+    "Baizhu": {
+        "element": "Dendro",
+        "weapon": "Catalyst"
+    },
+    "Lyney": {
         "element": "Pyro",
         "weapon": "Bow"
     },
-    "Zhongli": {
+    "Wriothesley": {
+        "element": "Cryo",
+        "weapon": "Catalyst"
+    },
+    "Neuvillette": {
+        "element": "Hydro",
+        "weapon": "Catalyst"
+    },
+    "Furina": {
+        "element": "Hydro",
+        "weapon": "Sword"
+    },
+    "Navia": {
         "element": "Geo",
+        "weapon": "Claymore"
+    },
+    "Xianyun": {
+        "element": "Anemo",
+        "weapon": "Catalyst"
+    },
+    "Chiori": {
+        "element": "Geo",
+        "weapon": "Sword"
+    },
+    "Sigewinne": {
+        "element": "Hydro",
+        "weapon": "Bow"
+    },
+    "Arlecchino": {
+        "element": "Pyro",
         "weapon": "Polearm"
+    },
+    "Clorinde": {
+        "element": "Electro",
+        "weapon": "Sword"
+    },
+    "Emilie": {
+        "element": "Dendro",
+        "weapon": "Polearm"
+    },
+    "Kinich": {
+        "element": "Dendro",
+        "weapon": "Claymore"
+    },
+    "Mualani": {
+        "element": "Hydro",
+        "weapon": "Catalyst"
     },
     "Xilonen": {
         "element": "Geo",
@@ -211,6 +211,10 @@
         "element": "Anemo",
         "weapon": "Claymore"
     },
+    "Lohen": {
+        "element": "Cryo",
+        "weapon": "Polearm"
+    },
     "Linnea": {
         "element": "Geo",
         "weapon": "Bow"
@@ -219,13 +223,21 @@
         "element": "Pyro",
         "weapon": "Catalyst"
     },
-    "Lohen": {
-        "element": "Cryo",
-        "weapon": "Polearm"
-    },
     "Sandrone": {
         "element": "Cryo",
         "weapon": "Claymore"
+    },
+    "Mitya": {
+        "element": "Electro",
+        "weapon": "Catalyst"
+    },
+    "Vodyanitsa": {
+        "element": "Hydro",
+        "weapon": "Catalyst"
+    },
+    "Vesna": {
+        "element": "Anemo",
+        "weapon": "Sword"
     },
     "Odette": {
         "element": "Cryo",

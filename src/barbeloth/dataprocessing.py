@@ -153,12 +153,14 @@ def parse_banner_history():
     all_patches = list(patch_columns.keys())    
 
 
-    def _patch_to_float(p):
-        return LUNA_VERSION_MAP.get(p, None) or (float(p) if p.replace(".", "", 1).isdigit() else None)
+    def _patch_to_float(p: str) -> float | None:
+        if p in LUNA_VERSION_MAP:
+            return LUNA_VERSION_MAP[p]
+        return float(p) if p.replace(".", "", 1).isdigit() else None
 
     all_patches = [
         p for p in all_patches
-        if _patch_to_float(p) is not None and _patch_to_float(p) <= CURRENT_PATCH
+        if (pf := _patch_to_float(p)) is not None and pf <= CURRENT_PATCH
     ]
 
 

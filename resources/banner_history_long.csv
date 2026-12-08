@@ -51,6 +51,8 @@ Venti,Luna VI,0,3,7,49,0.15217391304347827,1,0,Anemo,Bow
 Venti,Luna VII,0,4,7,50,0.15217391304347827,1,0,Anemo,Bow
 Venti,Luna VIII,0,5,7,51,0.15217391304347827,1,0,Anemo,Bow
 Venti,7.0,0,6,7,52,0.15217391304347827,1,0,Anemo,Bow
+Venti,7.1,0,7,7,53,0.15217391304347827,1,0,Anemo,Bow
+Venti,7.2,0,8,7,54,0.15217391304347827,1,0,Anemo,Bow
 Klee,1.0,1,0,1,1,0,0,0,Pyro,Catalyst
 Klee,1.1,0,1,1,2,1.0,0,0,Pyro,Catalyst
 Klee,1.2,0,2,1,3,1.0,0,0,Pyro,Catalyst
@@ -103,6 +105,8 @@ Klee,Luna VI,0,1,6,49,0.125,0,0,Pyro,Catalyst
 Klee,Luna VII,0,2,6,50,0.125,0,0,Pyro,Catalyst
 Klee,Luna VIII,0,3,6,51,0.125,0,0,Pyro,Catalyst
 Klee,7.0,0,4,6,52,0.125,0,0,Pyro,Catalyst
+Klee,7.1,0,5,6,53,0.125,0,0,Pyro,Catalyst
+Klee,7.2,0,6,6,54,0.125,0,0,Pyro,Catalyst
 Zhongli,1.1,1,0,1,1,0,1,0,Geo,Polearm
 Zhongli,1.2,0,1,1,2,1.0,1,0,Geo,Polearm
 Zhongli,1.3,0,2,1,3,1.0,1,0,Geo,Polearm
@@ -154,6 +158,8 @@ Zhongli,Luna VI,0,4,7,48,0.1590909090909091,1,0,Geo,Polearm
 Zhongli,Luna VII,0,5,7,49,0.1590909090909091,1,0,Geo,Polearm
 Zhongli,Luna VIII,0,6,7,50,0.1590909090909091,1,0,Geo,Polearm
 Zhongli,7.0,0,7,7,51,0.1590909090909091,1,0,Geo,Polearm
+Zhongli,7.1,0,8,7,52,0.1590909090909091,1,0,Geo,Polearm
+Zhongli,7.2,0,9,7,53,0.1590909090909091,1,0,Geo,Polearm
 Tartaglia,1.1,1,0,1,1,0,0,0,Hydro,Bow
 Tartaglia,1.2,0,1,1,2,1.0,0,0,Hydro,Bow
 Tartaglia,1.3,0,2,1,3,1.0,0,0,Hydro,Bow
@@ -205,6 +211,8 @@ Tartaglia,Luna VI,0,11,6,48,0.16216216216216217,0,0,Hydro,Bow
 Tartaglia,Luna VII,0,12,6,49,0.16216216216216217,0,0,Hydro,Bow
 Tartaglia,Luna VIII,0,13,6,50,0.16216216216216217,0,0,Hydro,Bow
 Tartaglia,7.0,0,14,6,51,0.16216216216216217,0,0,Hydro,Bow
+Tartaglia,7.1,0,15,6,52,0.16216216216216217,0,0,Hydro,Bow
+Tartaglia,7.2,0,16,6,53,0.16216216216216217,0,0,Hydro,Bow
 Ganyu,1.2,1,0,1,1,0,0,0,Cryo,Bow
 Ganyu,1.3,0,1,1,2,1.0,0,0,Cryo,Bow
 Ganyu,1.4,0,2,1,3,1.0,0,0,Cryo,Bow
@@ -255,6 +263,8 @@ Ganyu,Luna VI,0,11,5,47,0.1388888888888889,0,0,Cryo,Bow
 Ganyu,Luna VII,0,12,5,48,0.1388888888888889,0,0,Cryo,Bow
 Ganyu,Luna VIII,0,13,5,49,0.1388888888888889,0,0,Cryo,Bow
 Ganyu,7.0,0,14,5,50,0.1388888888888889,0,0,Cryo,Bow
+Ganyu,7.1,0,15,5,51,0.1388888888888889,0,0,Cryo,Bow
+Ganyu,7.2,0,16,5,52,0.1388888888888889,0,0,Cryo,Bow
 Albedo,1.2,1,0,1,1,0,0,0,Geo,Sword
 Albedo,1.3,0,1,1,2,1.0,0,0,Geo,Sword
 Albedo,1.4,0,2,1,3,1.0,0,0,Geo,Sword
@@ -305,6 +315,8 @@ Albedo,Luna VI,0,1,5,47,0.10869565217391304,0,0,Geo,Sword
 Albedo,Luna VII,0,2,5,48,0.10869565217391304,0,0,Geo,Sword
 Albedo,Luna VIII,0,3,5,49,0.10869565217391304,0,0,Geo,Sword
 Albedo,7.0,0,4,5,50,0.10869565217391304,0,0,Geo,Sword
+Albedo,7.1,0,5,5,51,0.10869565217391304,0,0,Geo,Sword
+Albedo,7.2,0,6,5,52,0.10869565217391304,0,0,Geo,Sword
 Xiao,1.3,1,0,1,1,0,0,0,Anemo,Polearm
 Xiao,1.4,0,1,1,2,1.0,0,0,Anemo,Polearm
 Xiao,1.5,0,2,1,3,1.0,0,0,Anemo,Polearm
@@ -354,6 +366,8 @@ Xiao,Luna VI,0,11,6,46,0.17142857142857143,0,0,Anemo,Polearm
 Xiao,Luna VII,0,12,6,47,0.17142857142857143,0,0,Anemo,Polearm
 Xiao,Luna VIII,0,13,6,48,0.17142857142857143,0,0,Anemo,Polearm
 Xiao,7.0,0,14,6,49,0.17142857142857143,0,0,Anemo,Polearm
+Xiao,7.1,0,15,6,50,0.17142857142857143,0,0,Anemo,Polearm
+Xiao,7.2,0,16,6,51,0.17142857142857143,0,0,Anemo,Polearm
 Hu Tao,1.3,1,0,1,1,0,0,0,Pyro,Polearm
 Hu Tao,1.4,0,1,1,2,1.0,0,0,Pyro,Polearm
 Hu Tao,1.5,0,2,1,3,1.0,0,0,Pyro,Polearm
@@ -403,6 +417,8 @@ Hu Tao,Luna VI,0,13,5,46,0.15151515151515152,0,0,Pyro,Polearm
 Hu Tao,Luna VII,0,14,5,47,0.15151515151515152,0,0,Pyro,Polearm
 Hu Tao,Luna VIII,0,15,5,48,0.15151515151515152,0,0,Pyro,Polearm
 Hu Tao,7.0,0,16,5,49,0.15151515151515152,0,0,Pyro,Polearm
+Hu Tao,7.1,0,17,5,50,0.15151515151515152,0,0,Pyro,Polearm
+Hu Tao,7.2,0,18,5,51,0.15151515151515152,0,0,Pyro,Polearm
 Eula,1.5,1,0,1,1,0,0,0,Cryo,Claymore
 Eula,1.6,0,1,1,2,1.0,0,0,Cryo,Claymore
 Eula,2.0,0,2,1,3,1.0,0,0,Cryo,Claymore
@@ -450,6 +466,8 @@ Eula,Luna VI,0,1,5,44,0.11627906976744186,0,0,Cryo,Claymore
 Eula,Luna VII,0,2,5,45,0.11627906976744186,0,0,Cryo,Claymore
 Eula,Luna VIII,0,3,5,46,0.11627906976744186,0,0,Cryo,Claymore
 Eula,7.0,0,4,5,47,0.11627906976744186,0,0,Cryo,Claymore
+Eula,7.1,0,5,5,48,0.11627906976744186,0,0,Cryo,Claymore
+Eula,7.2,0,6,5,49,0.11627906976744186,0,0,Cryo,Claymore
 Kaedehara Kazuha,1.6,1,0,1,1,0,0,0,Anemo,Sword
 Kaedehara Kazuha,2.0,0,1,1,2,1.0,0,0,Anemo,Sword
 Kaedehara Kazuha,2.1,0,2,1,3,1.0,0,0,Anemo,Sword
@@ -496,6 +514,8 @@ Kaedehara Kazuha,Luna VI,0,8,6,43,0.17142857142857143,0,0,Anemo,Sword
 Kaedehara Kazuha,Luna VII,0,9,6,44,0.17142857142857143,0,0,Anemo,Sword
 Kaedehara Kazuha,Luna VIII,0,10,6,45,0.17142857142857143,0,0,Anemo,Sword
 Kaedehara Kazuha,7.0,0,11,6,46,0.17142857142857143,0,0,Anemo,Sword
+Kaedehara Kazuha,7.1,0,12,6,47,0.17142857142857143,0,0,Anemo,Sword
+Kaedehara Kazuha,7.2,0,13,6,48,0.17142857142857143,0,0,Anemo,Sword
 Kamisato Ayaka,2.0,1,0,1,1,0,0,0,Cryo,Sword
 Kamisato Ayaka,2.1,0,1,1,2,1.0,0,0,Cryo,Sword
 Kamisato Ayaka,2.2,0,2,1,3,1.0,0,0,Cryo,Sword
@@ -541,6 +561,8 @@ Kamisato Ayaka,Luna VI,0,8,5,42,0.14705882352941177,0,0,Cryo,Sword
 Kamisato Ayaka,Luna VII,0,9,5,43,0.14705882352941177,0,0,Cryo,Sword
 Kamisato Ayaka,Luna VIII,0,10,5,44,0.14705882352941177,0,0,Cryo,Sword
 Kamisato Ayaka,7.0,0,11,5,45,0.14705882352941177,0,0,Cryo,Sword
+Kamisato Ayaka,7.1,0,12,5,46,0.14705882352941177,0,0,Cryo,Sword
+Kamisato Ayaka,7.2,0,13,5,47,0.14705882352941177,0,0,Cryo,Sword
 Yoimiya,2.0,1,0,1,1,0,0,0,Pyro,Bow
 Yoimiya,2.1,0,1,1,2,1.0,0,0,Pyro,Bow
 Yoimiya,2.2,0,2,1,3,1.0,0,0,Pyro,Bow
@@ -586,6 +608,8 @@ Yoimiya,Luna VI,0,8,6,42,0.17647058823529413,0,0,Pyro,Bow
 Yoimiya,Luna VII,0,9,6,43,0.17647058823529413,0,0,Pyro,Bow
 Yoimiya,Luna VIII,0,10,6,44,0.17647058823529413,0,0,Pyro,Bow
 Yoimiya,7.0,0,11,6,45,0.17647058823529413,0,0,Pyro,Bow
+Yoimiya,7.1,0,12,6,46,0.17647058823529413,0,0,Pyro,Bow
+Yoimiya,7.2,0,13,6,47,0.17647058823529413,0,0,Pyro,Bow
 Raiden Shogun,2.1,1,0,1,1,0,1,0,Electro,Polearm
 Raiden Shogun,2.2,0,1,1,2,1.0,1,0,Electro,Polearm
 Raiden Shogun,2.3,0,2,1,3,1.0,1,0,Electro,Polearm
@@ -630,6 +654,8 @@ Raiden Shogun,Luna VI,0,8,6,41,0.18181818181818182,1,0,Electro,Polearm
 Raiden Shogun,Luna VII,0,9,6,42,0.18181818181818182,1,0,Electro,Polearm
 Raiden Shogun,Luna VIII,1,0,7,43,0.18181818181818182,1,0,Electro,Polearm
 Raiden Shogun,7.0,0,1,7,44,0.16279069767441862,1,0,Electro,Polearm
+Raiden Shogun,7.1,0,2,7,45,0.16279069767441862,1,0,Electro,Polearm
+Raiden Shogun,7.2,0,3,7,46,0.16279069767441862,1,0,Electro,Polearm
 Sangonomiya Kokomi,2.1,1,0,1,1,0,0,0,Hydro,Catalyst
 Sangonomiya Kokomi,2.2,0,1,1,2,1.0,0,0,Hydro,Catalyst
 Sangonomiya Kokomi,2.3,0,2,1,3,1.0,0,0,Hydro,Catalyst
@@ -674,6 +700,8 @@ Sangonomiya Kokomi,Luna VI,0,8,5,41,0.15151515151515152,0,0,Hydro,Catalyst
 Sangonomiya Kokomi,Luna VII,0,9,5,42,0.15151515151515152,0,0,Hydro,Catalyst
 Sangonomiya Kokomi,Luna VIII,0,10,5,43,0.15151515151515152,0,0,Hydro,Catalyst
 Sangonomiya Kokomi,7.0,0,11,5,44,0.15151515151515152,0,0,Hydro,Catalyst
+Sangonomiya Kokomi,7.1,0,12,5,45,0.15151515151515152,0,0,Hydro,Catalyst
+Sangonomiya Kokomi,7.2,0,13,5,46,0.15151515151515152,0,0,Hydro,Catalyst
 Arataki Itto,2.3,1,0,1,1,0,0,0,Geo,Claymore
 Arataki Itto,2.4,0,1,1,2,1.0,0,0,Geo,Claymore
 Arataki Itto,2.5,0,2,1,3,1.0,0,0,Geo,Claymore
@@ -716,6 +744,8 @@ Arataki Itto,Luna VI,0,8,5,39,0.16129032258064516,0,0,Geo,Claymore
 Arataki Itto,Luna VII,0,9,5,40,0.16129032258064516,0,0,Geo,Claymore
 Arataki Itto,Luna VIII,0,10,5,41,0.16129032258064516,0,0,Geo,Claymore
 Arataki Itto,7.0,0,11,5,42,0.16129032258064516,0,0,Geo,Claymore
+Arataki Itto,7.1,0,12,5,43,0.16129032258064516,0,0,Geo,Claymore
+Arataki Itto,7.2,0,13,5,44,0.16129032258064516,0,0,Geo,Claymore
 Shenhe,2.4,1,0,1,1,0,0,0,Cryo,Polearm
 Shenhe,2.5,0,1,1,2,1.0,0,0,Cryo,Polearm
 Shenhe,2.6,0,2,1,3,1.0,0,0,Cryo,Polearm
@@ -757,6 +787,8 @@ Shenhe,Luna VI,0,7,4,38,0.12903225806451613,0,0,Cryo,Polearm
 Shenhe,Luna VII,0,8,4,39,0.12903225806451613,0,0,Cryo,Polearm
 Shenhe,Luna VIII,0,9,4,40,0.12903225806451613,0,0,Cryo,Polearm
 Shenhe,7.0,0,10,4,41,0.12903225806451613,0,0,Cryo,Polearm
+Shenhe,7.1,0,11,4,42,0.12903225806451613,0,0,Cryo,Polearm
+Shenhe,7.2,0,12,4,43,0.12903225806451613,0,0,Cryo,Polearm
 Yae Miko,2.5,1,0,1,1,0,0,0,Electro,Catalyst
 Yae Miko,2.6,0,1,1,2,1.0,0,0,Electro,Catalyst
 Yae Miko,2.7,0,2,1,3,1.0,0,0,Electro,Catalyst
@@ -797,6 +829,8 @@ Yae Miko,Luna VI,0,8,5,37,0.1724137931034483,0,0,Electro,Catalyst
 Yae Miko,Luna VII,0,9,5,38,0.1724137931034483,0,0,Electro,Catalyst
 Yae Miko,Luna VIII,0,10,5,39,0.1724137931034483,0,0,Electro,Catalyst
 Yae Miko,7.0,0,11,5,40,0.1724137931034483,0,0,Electro,Catalyst
+Yae Miko,7.1,0,12,5,41,0.1724137931034483,0,0,Electro,Catalyst
+Yae Miko,7.2,0,13,5,42,0.1724137931034483,0,0,Electro,Catalyst
 Kamisato Ayato,2.6,1,0,1,1,0,0,0,Hydro,Sword
 Kamisato Ayato,2.7,0,1,1,2,1.0,0,0,Hydro,Sword
 Kamisato Ayato,2.8,0,2,1,3,1.0,0,0,Hydro,Sword
@@ -836,6 +870,8 @@ Kamisato Ayato,Luna VI,0,8,4,36,0.14285714285714285,0,0,Hydro,Sword
 Kamisato Ayato,Luna VII,0,9,4,37,0.14285714285714285,0,0,Hydro,Sword
 Kamisato Ayato,Luna VIII,0,10,4,38,0.14285714285714285,0,0,Hydro,Sword
 Kamisato Ayato,7.0,0,11,4,39,0.14285714285714285,0,0,Hydro,Sword
+Kamisato Ayato,7.1,0,12,4,40,0.14285714285714285,0,0,Hydro,Sword
+Kamisato Ayato,7.2,0,13,4,41,0.14285714285714285,0,0,Hydro,Sword
 Yelan,2.7,1,0,1,1,0,0,0,Hydro,Bow
 Yelan,2.8,0,1,1,2,1.0,0,0,Hydro,Bow
 Yelan,3.0,0,2,1,3,1.0,0,0,Hydro,Bow
@@ -874,6 +910,8 @@ Yelan,Luna VI,0,5,5,35,0.16666666666666666,0,0,Hydro,Bow
 Yelan,Luna VII,0,6,5,36,0.16666666666666666,0,0,Hydro,Bow
 Yelan,Luna VIII,0,7,5,37,0.16666666666666666,0,0,Hydro,Bow
 Yelan,7.0,0,8,5,38,0.16666666666666666,0,0,Hydro,Bow
+Yelan,7.1,0,9,5,39,0.16666666666666666,0,0,Hydro,Bow
+Yelan,7.2,0,10,5,40,0.16666666666666666,0,0,Hydro,Bow
 Nilou,3.1,1,0,1,1,0,0,0,Hydro,Sword
 Nilou,3.2,0,1,1,2,1.0,0,0,Hydro,Sword
 Nilou,3.3,0,2,1,3,1.0,0,0,Hydro,Sword
@@ -909,6 +947,8 @@ Nilou,Luna VI,0,5,4,32,0.14814814814814814,0,0,Hydro,Sword
 Nilou,Luna VII,0,6,4,33,0.14814814814814814,0,0,Hydro,Sword
 Nilou,Luna VIII,0,7,4,34,0.14814814814814814,0,0,Hydro,Sword
 Nilou,7.0,0,8,4,35,0.14814814814814814,0,0,Hydro,Sword
+Nilou,7.1,0,9,4,36,0.14814814814814814,0,0,Hydro,Sword
+Nilou,7.2,0,10,4,37,0.14814814814814814,0,0,Hydro,Sword
 Cyno,3.1,1,0,1,1,0,0,0,Electro,Polearm
 Cyno,3.2,0,1,1,2,1.0,0,0,Electro,Polearm
 Cyno,3.3,0,2,1,3,1.0,0,0,Electro,Polearm
@@ -944,6 +984,8 @@ Cyno,Luna VI,0,5,4,32,0.14814814814814814,0,0,Electro,Polearm
 Cyno,Luna VII,0,6,4,33,0.14814814814814814,0,0,Electro,Polearm
 Cyno,Luna VIII,0,7,4,34,0.14814814814814814,0,0,Electro,Polearm
 Cyno,7.0,0,8,4,35,0.14814814814814814,0,0,Electro,Polearm
+Cyno,7.1,0,9,4,36,0.14814814814814814,0,0,Electro,Polearm
+Cyno,7.2,0,10,4,37,0.14814814814814814,0,0,Electro,Polearm
 Nahida,3.2,1,0,1,1,0,1,0,Dendro,Catalyst
 Nahida,3.3,0,1,1,2,1.0,1,0,Dendro,Catalyst
 Nahida,3.4,0,2,1,3,1.0,1,0,Dendro,Catalyst
@@ -978,6 +1020,8 @@ Nahida,Luna VI,0,5,5,31,0.19230769230769232,1,0,Dendro,Catalyst
 Nahida,Luna VII,0,6,5,32,0.19230769230769232,1,0,Dendro,Catalyst
 Nahida,Luna VIII,0,7,5,33,0.19230769230769232,1,0,Dendro,Catalyst
 Nahida,7.0,0,8,5,34,0.19230769230769232,1,0,Dendro,Catalyst
+Nahida,7.1,0,9,5,35,0.19230769230769232,1,0,Dendro,Catalyst
+Nahida,7.2,0,10,5,36,0.19230769230769232,1,0,Dendro,Catalyst
 Wanderer,3.3,1,0,1,1,0,0,0,Anemo,Catalyst
 Wanderer,3.4,0,1,1,2,1.0,0,0,Anemo,Catalyst
 Wanderer,3.5,0,2,1,3,1.0,0,0,Anemo,Catalyst
@@ -1011,6 +1055,8 @@ Wanderer,Luna VI,0,5,4,30,0.16,0,0,Anemo,Catalyst
 Wanderer,Luna VII,0,6,4,31,0.16,0,0,Anemo,Catalyst
 Wanderer,Luna VIII,0,7,4,32,0.16,0,0,Anemo,Catalyst
 Wanderer,7.0,0,8,4,33,0.16,0,0,Anemo,Catalyst
+Wanderer,7.1,0,9,4,34,0.16,0,0,Anemo,Catalyst
+Wanderer,7.2,0,10,4,35,0.16,0,0,Anemo,Catalyst
 Alhaitham,3.4,1,0,1,1,0,0,0,Dendro,Sword
 Alhaitham,3.5,0,1,1,2,1.0,0,0,Dendro,Sword
 Alhaitham,3.6,0,2,1,3,1.0,0,0,Dendro,Sword
@@ -1043,6 +1089,8 @@ Alhaitham,Luna VI,0,5,4,29,0.16666666666666666,0,0,Dendro,Sword
 Alhaitham,Luna VII,0,6,4,30,0.16666666666666666,0,0,Dendro,Sword
 Alhaitham,Luna VIII,0,7,4,31,0.16666666666666666,0,0,Dendro,Sword
 Alhaitham,7.0,0,8,4,32,0.16666666666666666,0,0,Dendro,Sword
+Alhaitham,7.1,0,9,4,33,0.16666666666666666,0,0,Dendro,Sword
+Alhaitham,7.2,0,10,4,34,0.16666666666666666,0,0,Dendro,Sword
 Baizhu,3.6,1,0,1,1,0,0,0,Dendro,Catalyst
 Baizhu,3.7,0,1,1,2,1.0,0,0,Dendro,Catalyst
 Baizhu,3.8,0,2,1,3,1.0,0,0,Dendro,Catalyst
@@ -1073,6 +1121,8 @@ Baizhu,Luna VI,0,11,4,27,0.25,0,0,Dendro,Catalyst
 Baizhu,Luna VII,0,12,4,28,0.25,0,0,Dendro,Catalyst
 Baizhu,Luna VIII,0,13,4,29,0.25,0,0,Dendro,Catalyst
 Baizhu,7.0,0,14,4,30,0.25,0,0,Dendro,Catalyst
+Baizhu,7.1,0,15,4,31,0.25,0,0,Dendro,Catalyst
+Baizhu,7.2,0,16,4,32,0.25,0,0,Dendro,Catalyst
 Lyney,4.0,1,0,1,1,0,0,0,Pyro,Bow
 Lyney,4.1,0,1,1,2,1.0,0,0,Pyro,Bow
 Lyney,4.2,0,2,1,3,1.0,0,0,Pyro,Bow
@@ -1100,6 +1150,8 @@ Lyney,Luna VI,1,0,4,24,0.25,0,1,Pyro,Bow
 Lyney,Luna VII,0,1,4,25,0.16666666666666666,0,0,Pyro,Bow
 Lyney,Luna VIII,0,2,4,26,0.16666666666666666,0,0,Pyro,Bow
 Lyney,7.0,0,3,4,27,0.16666666666666666,0,0,Pyro,Bow
+Lyney,7.1,0,4,4,28,0.16666666666666666,0,0,Pyro,Bow
+Lyney,7.2,0,5,4,29,0.16666666666666666,0,0,Pyro,Bow
 Wriothesley,4.1,1,0,1,1,0,0,0,Cryo,Catalyst
 Wriothesley,4.2,0,1,1,2,1.0,0,0,Cryo,Catalyst
 Wriothesley,4.3,0,2,1,3,1.0,0,0,Cryo,Catalyst
@@ -1126,6 +1178,8 @@ Wriothesley,Luna VI,0,10,2,23,0.15384615384615385,0,0,Cryo,Catalyst
 Wriothesley,Luna VII,0,11,2,24,0.15384615384615385,0,0,Cryo,Catalyst
 Wriothesley,Luna VIII,0,12,2,25,0.15384615384615385,0,0,Cryo,Catalyst
 Wriothesley,7.0,0,13,2,26,0.15384615384615385,0,0,Cryo,Catalyst
+Wriothesley,7.1,0,14,2,27,0.15384615384615385,0,0,Cryo,Catalyst
+Wriothesley,7.2,0,15,2,28,0.15384615384615385,0,0,Cryo,Catalyst
 Neuvillette,4.1,1,0,1,1,0,0,0,Hydro,Catalyst
 Neuvillette,4.2,0,1,1,2,1.0,0,0,Hydro,Catalyst
 Neuvillette,4.3,0,2,1,3,1.0,0,0,Hydro,Catalyst
@@ -1152,6 +1206,8 @@ Neuvillette,Luna VI,0,2,4,23,0.19047619047619047,0,0,Hydro,Catalyst
 Neuvillette,Luna VII,0,3,4,24,0.19047619047619047,0,0,Hydro,Catalyst
 Neuvillette,Luna VIII,0,4,4,25,0.19047619047619047,0,0,Hydro,Catalyst
 Neuvillette,7.0,0,5,4,26,0.19047619047619047,0,0,Hydro,Catalyst
+Neuvillette,7.1,0,6,4,27,0.19047619047619047,0,0,Hydro,Catalyst
+Neuvillette,7.2,0,7,4,28,0.19047619047619047,0,0,Hydro,Catalyst
 Furina,4.2,1,0,1,1,0,1,0,Hydro,Sword
 Furina,4.3,0,1,1,2,1.0,1,0,Hydro,Sword
 Furina,4.4,0,2,1,3,1.0,1,0,Hydro,Sword
@@ -1177,6 +1233,8 @@ Furina,Luna VI,0,4,4,22,0.2222222222222222,1,0,Hydro,Sword
 Furina,Luna VII,0,5,4,23,0.2222222222222222,1,0,Hydro,Sword
 Furina,Luna VIII,0,6,4,24,0.2222222222222222,1,0,Hydro,Sword
 Furina,7.0,0,7,4,25,0.2222222222222222,1,0,Hydro,Sword
+Furina,7.1,0,8,4,26,0.2222222222222222,1,0,Hydro,Sword
+Furina,7.2,1,0,5,27,0.2222222222222222,1,0,Hydro,Sword
 Navia,4.3,1,0,1,1,0,0,0,Geo,Claymore
 Navia,4.4,0,1,1,2,1.0,0,0,Geo,Claymore
 Navia,4.5,0,2,1,3,1.0,0,0,Geo,Claymore
@@ -1201,6 +1259,8 @@ Navia,Luna VI,1,0,4,21,0.23076923076923078,0,1,Geo,Claymore
 Navia,Luna VII,0,1,4,22,0.19047619047619047,0,0,Geo,Claymore
 Navia,Luna VIII,0,2,4,23,0.19047619047619047,0,0,Geo,Claymore
 Navia,7.0,0,3,4,24,0.19047619047619047,0,0,Geo,Claymore
+Navia,7.1,0,4,4,25,0.19047619047619047,0,0,Geo,Claymore
+Navia,7.2,0,5,4,26,0.19047619047619047,0,0,Geo,Claymore
 Xianyun,4.4,1,0,1,1,0,0,0,Anemo,Catalyst
 Xianyun,4.5,0,1,1,2,1.0,0,0,Anemo,Catalyst
 Xianyun,4.6,0,2,1,3,1.0,0,0,Anemo,Catalyst
@@ -1224,6 +1284,8 @@ Xianyun,Luna VI,0,9,2,20,0.18181818181818182,0,0,Anemo,Catalyst
 Xianyun,Luna VII,0,10,2,21,0.18181818181818182,0,0,Anemo,Catalyst
 Xianyun,Luna VIII,0,11,2,22,0.18181818181818182,0,0,Anemo,Catalyst
 Xianyun,7.0,0,12,2,23,0.18181818181818182,0,0,Anemo,Catalyst
+Xianyun,7.1,0,13,2,24,0.18181818181818182,0,0,Anemo,Catalyst
+Xianyun,7.2,0,14,2,25,0.18181818181818182,0,0,Anemo,Catalyst
 Chiori,4.5,1,0,1,1,0,0,0,Geo,Sword
 Chiori,4.6,0,1,1,2,1.0,0,0,Geo,Sword
 Chiori,4.7,0,2,1,3,1.0,0,0,Geo,Sword
@@ -1246,6 +1308,8 @@ Chiori,Luna VI,0,8,3,19,0.2727272727272727,0,0,Geo,Sword
 Chiori,Luna VII,0,9,3,20,0.2727272727272727,0,0,Geo,Sword
 Chiori,Luna VIII,0,10,3,21,0.2727272727272727,0,0,Geo,Sword
 Chiori,7.0,0,11,3,22,0.2727272727272727,0,0,Geo,Sword
+Chiori,7.1,0,12,3,23,0.2727272727272727,0,0,Geo,Sword
+Chiori,7.2,0,13,3,24,0.2727272727272727,0,0,Geo,Sword
 Arlecchino,4.6,1,0,1,1,0,0,0,Pyro,Polearm
 Arlecchino,4.7,0,1,1,2,1.0,0,0,Pyro,Polearm
 Arlecchino,4.8,0,2,1,3,1.0,0,0,Pyro,Polearm
@@ -1267,6 +1331,8 @@ Arlecchino,Luna VI,0,4,3,18,0.21428571428571427,0,0,Pyro,Polearm
 Arlecchino,Luna VII,0,5,3,19,0.21428571428571427,0,0,Pyro,Polearm
 Arlecchino,Luna VIII,0,6,3,20,0.21428571428571427,0,0,Pyro,Polearm
 Arlecchino,7.0,1,0,4,21,0.21428571428571427,0,0,Pyro,Polearm
+Arlecchino,7.1,0,1,4,22,0.19047619047619047,0,0,Pyro,Polearm
+Arlecchino,7.2,0,2,4,23,0.19047619047619047,0,0,Pyro,Polearm
 Sigewinne,4.7,1,0,1,1,0,0,0,Hydro,Bow
 Sigewinne,4.8,0,1,1,2,1.0,0,0,Hydro,Bow
 Sigewinne,5.0,0,2,1,3,1.0,0,0,Hydro,Bow
@@ -1287,6 +1353,8 @@ Sigewinne,Luna VI,1,0,3,17,0.2857142857142857,0,1,Hydro,Bow
 Sigewinne,Luna VII,0,1,3,18,0.17647058823529413,0,0,Hydro,Bow
 Sigewinne,Luna VIII,0,2,3,19,0.17647058823529413,0,0,Hydro,Bow
 Sigewinne,7.0,0,3,3,20,0.17647058823529413,0,0,Hydro,Bow
+Sigewinne,7.1,0,4,3,21,0.17647058823529413,0,0,Hydro,Bow
+Sigewinne,7.2,0,5,3,22,0.17647058823529413,0,0,Hydro,Bow
 Clorinde,4.7,1,0,1,1,0,0,0,Electro,Sword
 Clorinde,4.8,0,1,1,2,1.0,0,0,Electro,Sword
 Clorinde,5.0,0,2,1,3,1.0,0,0,Electro,Sword
@@ -1307,6 +1375,8 @@ Clorinde,Luna VI,1,0,3,17,0.3333333333333333,0,1,Electro,Sword
 Clorinde,Luna VII,0,1,3,18,0.17647058823529413,0,0,Electro,Sword
 Clorinde,Luna VIII,0,2,3,19,0.17647058823529413,0,0,Electro,Sword
 Clorinde,7.0,0,3,3,20,0.17647058823529413,0,0,Electro,Sword
+Clorinde,7.1,0,4,3,21,0.17647058823529413,0,0,Electro,Sword
+Clorinde,7.2,0,5,3,22,0.17647058823529413,0,0,Electro,Sword
 Emilie,4.8,1,0,1,1,0,0,0,Dendro,Polearm
 Emilie,5.0,0,1,1,2,1.0,0,0,Dendro,Polearm
 Emilie,5.1,0,2,1,3,1.0,0,0,Dendro,Polearm
@@ -1326,6 +1396,8 @@ Emilie,Luna VI,1,0,3,16,0.2222222222222222,0,1,Dendro,Polearm
 Emilie,Luna VII,0,1,3,17,0.1875,0,0,Dendro,Polearm
 Emilie,Luna VIII,0,2,3,18,0.1875,0,0,Dendro,Polearm
 Emilie,7.0,0,3,3,19,0.1875,0,0,Dendro,Polearm
+Emilie,7.1,0,4,3,20,0.1875,0,0,Dendro,Polearm
+Emilie,7.2,0,5,3,21,0.1875,0,0,Dendro,Polearm
 Kinich,5.0,1,0,1,1,0,0,0,Dendro,Claymore
 Kinich,5.1,0,1,1,2,1.0,0,0,Dendro,Claymore
 Kinich,5.2,0,2,1,3,1.0,0,0,Dendro,Claymore
@@ -1344,6 +1416,8 @@ Kinich,Luna VI,0,8,2,15,0.2857142857142857,0,0,Dendro,Claymore
 Kinich,Luna VII,0,9,2,16,0.2857142857142857,0,0,Dendro,Claymore
 Kinich,Luna VIII,0,10,2,17,0.2857142857142857,0,0,Dendro,Claymore
 Kinich,7.0,0,11,2,18,0.2857142857142857,0,0,Dendro,Claymore
+Kinich,7.1,0,12,2,19,0.2857142857142857,0,0,Dendro,Claymore
+Kinich,7.2,0,13,2,20,0.2857142857142857,0,0,Dendro,Claymore
 Mualani,5.0,1,0,1,1,0,0,0,Hydro,Catalyst
 Mualani,5.1,0,1,1,2,1.0,0,0,Hydro,Catalyst
 Mualani,5.2,0,2,1,3,1.0,0,0,Hydro,Catalyst
@@ -1362,6 +1436,8 @@ Mualani,Luna VI,0,6,2,15,0.2222222222222222,0,0,Hydro,Catalyst
 Mualani,Luna VII,0,7,2,16,0.2222222222222222,0,0,Hydro,Catalyst
 Mualani,Luna VIII,0,8,2,17,0.2222222222222222,0,0,Hydro,Catalyst
 Mualani,7.0,0,9,2,18,0.2222222222222222,0,0,Hydro,Catalyst
+Mualani,7.1,0,10,2,19,0.2222222222222222,0,0,Hydro,Catalyst
+Mualani,7.2,0,11,2,20,0.2222222222222222,0,0,Hydro,Catalyst
 Xilonen,5.1,1,0,1,1,0,0,0,Geo,Sword
 Xilonen,5.2,0,1,1,2,1.0,0,0,Geo,Sword
 Xilonen,5.3,0,2,1,3,1.0,0,0,Geo,Sword
@@ -1379,6 +1455,8 @@ Xilonen,Luna VI,0,3,3,14,0.2727272727272727,0,0,Geo,Sword
 Xilonen,Luna VII,0,4,3,15,0.2727272727272727,0,0,Geo,Sword
 Xilonen,Luna VIII,0,5,3,16,0.2727272727272727,0,0,Geo,Sword
 Xilonen,7.0,0,6,3,17,0.2727272727272727,0,0,Geo,Sword
+Xilonen,7.1,0,7,3,18,0.2727272727272727,0,0,Geo,Sword
+Xilonen,7.2,0,8,3,19,0.2727272727272727,0,0,Geo,Sword
 Chasca,5.2,1,0,1,1,0,0,0,Anemo,Bow
 Chasca,5.3,0,1,1,2,1.0,0,0,Anemo,Bow
 Chasca,5.4,0,2,1,3,1.0,0,0,Anemo,Bow
@@ -1395,6 +1473,8 @@ Chasca,Luna VI,1,0,3,13,0.2857142857142857,0,0,Anemo,Bow
 Chasca,Luna VII,0,1,3,14,0.23076923076923078,0,0,Anemo,Bow
 Chasca,Luna VIII,0,2,3,15,0.23076923076923078,0,0,Anemo,Bow
 Chasca,7.0,0,3,3,16,0.23076923076923078,0,0,Anemo,Bow
+Chasca,7.1,0,4,3,17,0.23076923076923078,0,0,Anemo,Bow
+Chasca,7.2,0,5,3,18,0.23076923076923078,0,0,Anemo,Bow
 Mavuika,5.3,1,0,1,1,0,1,0,Pyro,Claymore
 Mavuika,5.4,0,1,1,2,1.0,1,0,Pyro,Claymore
 Mavuika,5.5,0,2,1,3,1.0,1,0,Pyro,Claymore
@@ -1410,6 +1490,8 @@ Mavuika,Luna VI,0,7,2,12,0.4,1,0,Pyro,Claymore
 Mavuika,Luna VII,1,0,3,13,0.4,1,0,Pyro,Claymore
 Mavuika,Luna VIII,0,1,3,14,0.23076923076923078,1,0,Pyro,Claymore
 Mavuika,7.0,0,2,3,15,0.23076923076923078,1,0,Pyro,Claymore
+Mavuika,7.1,0,3,3,16,0.23076923076923078,1,0,Pyro,Claymore
+Mavuika,7.2,0,4,3,17,0.23076923076923078,1,0,Pyro,Claymore
 Citlali,5.3,1,0,1,1,0,0,0,Cryo,Catalyst
 Citlali,5.4,0,1,1,2,1.0,0,0,Cryo,Catalyst
 Citlali,5.5,0,2,1,3,1.0,0,0,Cryo,Catalyst
@@ -1425,6 +1507,8 @@ Citlali,Luna VI,0,6,2,12,0.3333333333333333,0,0,Cryo,Catalyst
 Citlali,Luna VII,0,7,2,13,0.3333333333333333,0,0,Cryo,Catalyst
 Citlali,Luna VIII,1,0,3,14,0.3333333333333333,0,0,Cryo,Catalyst
 Citlali,7.0,0,1,3,15,0.21428571428571427,0,0,Cryo,Catalyst
+Citlali,7.1,0,2,3,16,0.21428571428571427,0,0,Cryo,Catalyst
+Citlali,7.2,0,3,3,17,0.21428571428571427,0,0,Cryo,Catalyst
 Varesa,5.5,1,0,1,1,0,0,0,Electro,Catalyst
 Varesa,5.6,0,1,1,2,1.0,0,0,Electro,Catalyst
 Varesa,5.7,0,2,1,3,1.0,0,0,Electro,Catalyst
@@ -1438,6 +1522,8 @@ Varesa,Luna VI,0,3,2,10,0.2857142857142857,0,0,Electro,Catalyst
 Varesa,Luna VII,0,4,2,11,0.2857142857142857,0,0,Electro,Catalyst
 Varesa,Luna VIII,0,5,2,12,0.2857142857142857,0,0,Electro,Catalyst
 Varesa,7.0,0,6,2,13,0.2857142857142857,0,0,Electro,Catalyst
+Varesa,7.1,0,7,2,14,0.2857142857142857,0,0,Electro,Catalyst
+Varesa,7.2,0,8,2,15,0.2857142857142857,0,0,Electro,Catalyst
 Escoffier,5.6,1,0,1,1,0,0,0,Cryo,Polearm
 Escoffier,5.7,0,1,1,2,1.0,0,0,Cryo,Polearm
 Escoffier,5.8,0,2,1,3,1.0,0,0,Cryo,Polearm
@@ -1450,6 +1536,8 @@ Escoffier,Luna VI,0,1,2,9,0.25,0,0,Cryo,Polearm
 Escoffier,Luna VII,0,2,2,10,0.25,0,0,Cryo,Polearm
 Escoffier,Luna VIII,0,3,2,11,0.25,0,0,Cryo,Polearm
 Escoffier,7.0,0,4,2,12,0.25,0,0,Cryo,Polearm
+Escoffier,7.1,1,0,3,13,0.25,0,0,Cryo,Polearm
+Escoffier,7.2,0,1,3,14,0.23076923076923078,0,0,Cryo,Polearm
 Skirk,5.7,1,0,1,1,0,0,0,Cryo,Sword
 Skirk,5.8,0,1,1,2,1.0,0,0,Cryo,Sword
 Skirk,Luna I,0,2,1,3,1.0,0,0,Cryo,Sword
@@ -1461,6 +1549,8 @@ Skirk,Luna VI,0,1,2,8,0.2857142857142857,0,0,Cryo,Sword
 Skirk,Luna VII,0,2,2,9,0.2857142857142857,0,0,Cryo,Sword
 Skirk,Luna VIII,0,3,2,10,0.2857142857142857,0,0,Cryo,Sword
 Skirk,7.0,0,4,2,11,0.2857142857142857,0,0,Cryo,Sword
+Skirk,7.1,1,0,3,12,0.2857142857142857,0,0,Cryo,Sword
+Skirk,7.2,0,1,3,13,0.25,0,0,Cryo,Sword
 Ineffa,5.8,1,0,1,1,0,0,0,Electro,Polearm
 Ineffa,Luna I,0,1,1,2,1.0,0,0,Electro,Polearm
 Ineffa,Luna II,0,2,1,3,1.0,0,0,Electro,Polearm
@@ -1471,6 +1561,8 @@ Ineffa,Luna VI,0,2,2,7,0.4,0,0,Electro,Polearm
 Ineffa,Luna VII,0,3,2,8,0.4,0,0,Electro,Polearm
 Ineffa,Luna VIII,0,4,2,9,0.4,0,0,Electro,Polearm
 Ineffa,7.0,1,0,3,10,0.4,0,0,Electro,Polearm
+Ineffa,7.1,0,1,3,11,0.3,0,0,Electro,Polearm
+Ineffa,7.2,0,2,3,12,0.3,0,0,Electro,Polearm
 Lauma,Luna I,1,0,1,1,0,0,0,Dendro,Catalyst
 Lauma,Luna II,0,1,1,2,1.0,0,0,Dendro,Catalyst
 Lauma,Luna III,0,2,1,3,1.0,0,0,Dendro,Catalyst
@@ -1480,6 +1572,8 @@ Lauma,Luna VI,1,0,2,6,1.0,0,0,Dendro,Catalyst
 Lauma,Luna VII,0,1,2,7,0.3333333333333333,0,0,Dendro,Catalyst
 Lauma,Luna VIII,0,2,2,8,0.3333333333333333,0,0,Dendro,Catalyst
 Lauma,7.0,0,3,2,9,0.3333333333333333,0,0,Dendro,Catalyst
+Lauma,7.1,0,4,2,10,0.3333333333333333,0,0,Dendro,Catalyst
+Lauma,7.2,0,5,2,11,0.3333333333333333,0,0,Dendro,Catalyst
 Flins,Luna I,1,0,1,1,0,0,0,Electro,Polearm
 Flins,Luna II,0,1,1,2,1.0,0,0,Electro,Polearm
 Flins,Luna III,0,2,1,3,1.0,0,0,Electro,Polearm
@@ -1489,6 +1583,8 @@ Flins,Luna VI,0,1,2,6,0.4,0,0,Electro,Polearm
 Flins,Luna VII,0,2,2,7,0.4,0,0,Electro,Polearm
 Flins,Luna VIII,0,3,2,8,0.4,0,0,Electro,Polearm
 Flins,7.0,1,0,3,9,0.4,0,0,Electro,Polearm
+Flins,7.1,0,1,3,10,0.3333333333333333,0,0,Electro,Polearm
+Flins,7.2,0,2,3,11,0.3333333333333333,0,0,Electro,Polearm
 Nefer,Luna II,1,0,1,1,0,0,0,Dendro,Catalyst
 Nefer,Luna III,0,1,1,2,1.0,0,0,Dendro,Catalyst
 Nefer,Luna IV,0,2,1,3,1.0,0,0,Dendro,Catalyst
@@ -1497,6 +1593,8 @@ Nefer,Luna VI,1,0,2,5,1.0,0,0,Dendro,Catalyst
 Nefer,Luna VII,0,1,2,6,0.4,0,0,Dendro,Catalyst
 Nefer,Luna VIII,0,2,2,7,0.4,0,0,Dendro,Catalyst
 Nefer,7.0,0,3,2,8,0.4,0,0,Dendro,Catalyst
+Nefer,7.1,0,4,2,9,0.4,0,0,Dendro,Catalyst
+Nefer,7.2,0,5,2,10,0.4,0,0,Dendro,Catalyst
 Durin,Luna III,1,0,1,1,0,0,0,Pyro,Sword
 Durin,Luna IV,0,1,1,2,1.0,0,0,Pyro,Sword
 Durin,Luna V,0,2,1,3,1.0,0,0,Pyro,Sword
@@ -1504,33 +1602,56 @@ Durin,Luna VI,0,3,1,4,1.0,0,0,Pyro,Sword
 Durin,Luna VII,1,0,2,5,1.0,0,0,Pyro,Sword
 Durin,Luna VIII,0,1,2,6,0.4,0,0,Pyro,Sword
 Durin,7.0,0,2,2,7,0.4,0,0,Pyro,Sword
+Durin,7.1,0,3,2,8,0.4,0,0,Pyro,Sword
+Durin,7.2,0,4,2,9,0.4,0,0,Pyro,Sword
 Columbina,Luna IV,1,0,1,1,0,1,0,Hydro,Catalyst
 Columbina,Luna V,0,1,1,2,1.0,1,0,Hydro,Catalyst
 Columbina,Luna VI,0,2,1,3,1.0,1,0,Hydro,Catalyst
 Columbina,Luna VII,0,3,1,4,1.0,1,0,Hydro,Catalyst
 Columbina,Luna VIII,1,0,2,5,1.0,1,0,Hydro,Catalyst
 Columbina,7.0,0,1,2,6,0.4,1,0,Hydro,Catalyst
+Columbina,7.1,0,2,2,7,0.4,1,0,Hydro,Catalyst
+Columbina,7.2,0,3,2,8,0.4,1,0,Hydro,Catalyst
 Zibai,Luna IV,1,0,1,1,0,0,0,Geo,Sword
 Zibai,Luna V,0,1,1,2,1.0,0,0,Geo,Sword
 Zibai,Luna VI,0,2,1,3,1.0,0,0,Geo,Sword
 Zibai,Luna VII,0,3,1,4,1.0,0,0,Geo,Sword
 Zibai,Luna VIII,0,4,1,5,1.0,0,0,Geo,Sword
 Zibai,7.0,0,5,1,6,1.0,0,0,Geo,Sword
+Zibai,7.1,0,6,1,7,1.0,0,0,Geo,Sword
+Zibai,7.2,0,7,1,8,1.0,0,0,Geo,Sword
 Varka,Luna V,1,0,1,1,0,0,0,Anemo,Claymore
 Varka,Luna VI,0,1,1,2,1.0,0,0,Anemo,Claymore
 Varka,Luna VII,0,2,1,3,1.0,0,0,Anemo,Claymore
 Varka,Luna VIII,0,3,1,4,1.0,0,0,Anemo,Claymore
 Varka,7.0,0,4,1,5,1.0,0,0,Anemo,Claymore
+Varka,7.1,0,5,1,6,1.0,0,0,Anemo,Claymore
+Varka,7.2,0,6,1,7,1.0,0,0,Anemo,Claymore
 Linnea,Luna VI,1,0,1,1,0,0,0,Geo,Bow
 Linnea,Luna VII,0,1,1,2,1.0,0,0,Geo,Bow
 Linnea,Luna VIII,0,2,1,3,1.0,0,0,Geo,Bow
 Linnea,7.0,0,3,1,4,1.0,0,0,Geo,Bow
+Linnea,7.1,0,4,1,5,1.0,0,0,Geo,Bow
+Linnea,7.2,0,5,1,6,1.0,0,0,Geo,Bow
 Lohen,Luna VII,1,0,1,1,0,0,0,Cryo,Polearm
 Lohen,Luna VIII,0,1,1,2,1.0,0,0,Cryo,Polearm
 Lohen,7.0,0,2,1,3,1.0,0,0,Cryo,Polearm
+Lohen,7.1,0,3,1,4,1.0,0,0,Cryo,Polearm
+Lohen,7.2,0,4,1,5,1.0,0,0,Cryo,Polearm
 Nicole,Luna VII,1,0,1,1,0,0,0,Pyro,Catalyst
 Nicole,Luna VIII,0,1,1,2,1.0,0,0,Pyro,Catalyst
 Nicole,7.0,0,2,1,3,1.0,0,0,Pyro,Catalyst
+Nicole,7.1,0,3,1,4,1.0,0,0,Pyro,Catalyst
+Nicole,7.2,0,4,1,5,1.0,0,0,Pyro,Catalyst
 Sandrone,Luna VIII,1,0,1,1,0,0,0,Cryo,Claymore
 Sandrone,7.0,0,1,1,2,1.0,0,0,Cryo,Claymore
+Sandrone,7.1,0,2,1,3,1.0,0,0,Cryo,Claymore
+Sandrone,7.2,0,3,1,4,1.0,0,0,Cryo,Claymore
 Odette,7.0,1,0,1,1,0,0,0,Cryo,Sword
+Odette,7.1,0,1,1,2,1.0,0,0,Cryo,Sword
+Odette,7.2,0,2,1,3,1.0,0,0,Cryo,Sword
+Mitya,7.2,1,0,1,1,0,0,0,Electro,Catalyst
+Vodyanitsa,7.1,1,0,1,1,0,0,0,Hydro,Catalyst
+Vodyanitsa,7.2,0,1,1,2,1.0,0,0,Hydro,Catalyst
+Vesna,7.1,1,0,1,1,0,0,0,Anemo,Sword
+Vesna,7.2,0,1,1,2,1.0,0,0,Anemo,Sword

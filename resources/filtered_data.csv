@@ -27,7 +27,7 @@ Baizhu,3,Dendro,Catalyst
 Lyney,3,Pyro,Bow
 Wriothesley,2,Cryo,Catalyst
 Neuvillette,4,Hydro,Catalyst
-Furina,4,Hydro,Sword
+Furina,5,Hydro,Sword
 Navia,3,Geo,Claymore
 Xianyun,2,Anemo,Catalyst
 Chiori,2,Geo,Sword
@@ -42,8 +42,8 @@ Chasca,3,Anemo,Bow
 Mavuika,3,Pyro,Claymore
 Citlali,3,Cryo,Catalyst
 Varesa,2,Electro,Catalyst
-Escoffier,2,Cryo,Polearm
-Skirk,2,Cryo,Sword
+Escoffier,3,Cryo,Polearm
+Skirk,3,Cryo,Sword
 Ineffa,3,Electro,Polearm
 Lauma,2,Dendro,Catalyst
 Flins,3,Electro,Polearm
@@ -57,3 +57,6 @@ Lohen,1,Cryo,Polearm
 Nicole,1,Pyro,Catalyst
 Sandrone,1,Cryo,Claymore
 Odette,1,Cryo,Sword
+Mitya,1,Electro,Catalyst
+Vodyanitsa,1,Hydro,Catalyst
+Vesna,1,Anemo,Sword
